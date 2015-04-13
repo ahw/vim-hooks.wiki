@@ -1,7 +1,3 @@
-![VimHooks](https://pd93f014.s3.amazonaws.com/vim-hooks.svg?v=1)
-
-Introduction
-============
 This is a Vim plugin that lets you automatically execute arbitrary shell
 scripts after specific `autocmd` events are fired while editing certain files.
 It does this by looking for specially-named scripts  in your current working
