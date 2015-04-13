@@ -72,14 +72,6 @@ stdout opened in a new window._
 
 ![VimHooks Buffer Output GIF](https://s3.amazonaws.com/pd93f014/buffer-output-2.gif)
 
-If they do not, VimHooks will ask if you want to set the executable bit
-before running a script for the first time. If you type `y`, it will run the
-above shell command and then execute the hook script. If you type `n`, it
-will leave the permissions as-is and then *ignore that script for the
-duration of your Vim session.*
-
-![Set Permissions GIF](http://g.recordit.co/I4hxwkypZo.gif)
-
 Which autocmd events are exposed by Vim Hooks?
 ==============================================
 Currently, VimHooks responds to
