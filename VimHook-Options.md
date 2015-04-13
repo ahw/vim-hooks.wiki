@@ -1,5 +1,3 @@
-VimHook Options
-===============
 As of release [1.4.1](https://github.com/ahw/vim-hooks/releases/tag/1.4.1),
 VimHook supports additional functionality that is exposed by setting various
 VimHook _options_. Option flags are set either (1) _in the source code_ of a hook
