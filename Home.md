@@ -1,26 +1,5 @@
 ![VimHooks](https://pd93f014.s3.amazonaws.com/vim-hooks.svg?v=1)
 
-- [Introduction](#introduction)
-- [Demos](#demos)
-    - [Sass Recompilation and Browser Reload](#sass-recompilation-and-browser-reload)
-    - [**New!** Vim as REPL](#vim-as-repl)
-- [Installation](#installation)
-- [How it works](#how-it-works)
-    - [**New!** VimHook naming pattern](#vimhook-naming-pattern)
-    - [Arguments provided to a hook script](#arguments-provided-to-a-hook-script)
-- [**New!** VimHook Options](#vimhook-options)
-    - [Available options](#available-options)
-    - [How to set options](#how-to-set-options)
-- [Commands](#commands)
-    - [ListVimHooks](#listvimhooks)
-    - [FindHookFiles](#findhookfiles)
-    - [ExecuteHookFiles](#executehookfiles)
-    - [StopExecutingHooks](#stopexecutinghooks)
-    - [StartExecutingHooks](#startexecutinghooks)
-- [Permissions](#permissions)
-- [Which autocmd events are exposed by vim-hooks?](#which-autocmd-events-are-exposed-by-vim-hooks)
-- [Example usage](#example-usage)
-
 Introduction
 ============
 This is a Vim plugin that lets you automatically execute arbitrary shell
