@@ -22,34 +22,3 @@ particular session. They are listed in the order they would (synchronously)
 execute and can be toggled on and off interactively. You can make edits to
 hook scripts on the fly and the changes will be reflected the next time they
 are run.
-
-This plugin was motivated by the pain of the save-switch-reload cycle between
-editor and browser that eats up so much time in web development. I have
-included some [examples](#example-usage) that I think help illustrate how
-quickly you can exploit this plugin to speed up that iteration time. While I
-have found a number of editors which are able to "live preview" raw CSS changes
-or HTML changes, their capabilities almost always end there. How about when you
-want to Browserify your JavaScript? And compile and minify your Sass files?
-With this plugin you can restart your Jekyll server, you can play around with a
-SQL SELECT statement and see the query result in a split window&mdash;hell,
-I've even written hook scripts that run a build step and then pipe result over
-`ssh` to my laptop where I feed it to `pbcopy` so that I have it in my system
-clipboard in order to paste into an cumbersome content-scheduling tool at work
-(don't ask).
-
-<!--
-I wrote this plugin specifically to ease the write-save-switch-reload pain of
-web development, and although my most salient use case so far is the ability to
-auto-reload Chrome, Firefox, and Safari tabs after a single file save (`:w`) in
-Vim (see obnoxious flashing gif below), I have a feeling there are a lot of
-other interesting use cases out there. Recently I've added the ability to use
-Vim as a sort of REPL. If you've ever wanted an easy way of hooking arbitrary
-shell scripts into Vim events, this plugin is for you.
--->
-
-If you've made it this far, congratulations. In the next sections I'll describe
-how to install the VimHooks plugin, give a bit of background on `autocommands`
-and events in Vim, and then explain in detail how to use VimHooks, what
-additional options are available, and what commands the plugin exposes. If you
-are not familiar with `autocommand`s in Vim, run `:help autocommand` for an
-overview.
