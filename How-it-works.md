@@ -32,3 +32,9 @@ Arguments provided to a hook script
 Each script is passed (1) the name of the current buffer and (2) the triggered event
 name as command-line arguments, in that order. So in a Bash shell script you
 could, for example, use `$1` and `$2` to access these values.
+
+#### Footnotes
+<sup>1</sup> Actually, VimHooks only iterates over all the hook files for the
+very first trigger of some new filename/event combination. It then populates a cache
+which is accessed whenever that same filename/event combination is fired
+again.
