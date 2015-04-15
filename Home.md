@@ -19,7 +19,7 @@ Hooks **report stderr** when they
 exit with a non-zero exit code.<sup>1</sup> Finally, the `:ListVimHooks` command
 provides a listing of all enabled and disabled hook scripts available in a
 particular session. They are listed in the order they would (synchronously)
-execute and can be **toggled on and off interactively.*** You can make edits to
+execute and can be **toggled on and off interactively.** You can make edits to
 hook scripts on the fly and the changes will be reflected the next time they
 are run.
 
