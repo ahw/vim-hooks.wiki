@@ -13,12 +13,15 @@ throughout this document, can live at the project level or at a global level
 in `~/.vimhooks/`.  Hooks can be **synchronous** (the default) or
 **asynchronous** (in a fire-and-forget sort of way). The `autocmd` triggers
 can be **debounced** so hooks are only executed once within a specified
-window of time. The stdout produced by hook scripts can be loaded into a
-split window that refreshes automatically every time the hook is executed.
-Hooks that are configured to run silently will still report stderr when they
-exit with a non-zero exit code. Finally, the `:ListVimHooks` command
+window of time. The **stdout produced by hook scripts can be buffered** into a
+split window that **refreshes automatically** every time the hook is executed.
+Hooks **report stderr** when they
+exit with a non-zero exit code.<sup>1</sup> Finally, the `:ListVimHooks` command
 provides a listing of all enabled and disabled hook scripts available in a
 particular session. They are listed in the order they would (synchronously)
-execute and can be toggled on and off interactively. You can make edits to
+execute and can be **toggled on and off interactively.*** You can make edits to
 hook scripts on the fly and the changes will be reflected the next time they
 are run.
+
+### Footnotes
+<sup>1</sup> The exception is that asynchronous hooks do _not_ report stdout or stderr. (See the VimHook Options section for more details).
